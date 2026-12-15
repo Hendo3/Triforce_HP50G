@@ -1,0 +1,59 @@
+{
+  "name": "HP User RPL",
+  "scopeName": "source.hp-userrpl",
+  "patterns": [
+    {
+      "name": "comment.line.at.hp-userrpl",
+      "begin": "@",
+      "end": "@|$"
+    },
+    {
+      "name": "string.quoted.double.hp-userrpl",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.hp-userrpl",
+          "match": "\\\\."
+        }
+      ]
+    },
+    {
+      "name": "string.quoted.single.hp-userrpl",
+      "begin": "'",
+      "end": "'"
+    },
+    {
+      "name": "punctuation.section.block.hp-userrpl",
+      "match": "«|»|\\\\<<|\\\\>>"
+    },
+    {
+      "name": "keyword.control.hp-userrpl",
+      "match": "(?<![\\w])(?:IFERR|IF|THEN|ELSE|END|CASE|START|FOR|NEXT|STEP|DO|UNTIL|WHILE|REPEAT|IFT|IFTE)(?![\\w])"
+    },
+    {
+      "name": "support.function.stack.hp-userrpl",
+      "match": "(?<![\\w])(?:DUP2|DUP|DROP2|DROP|SWAP|OVER|ROT|ROLLD|ROLL|PICK|DEPTH|CLEAR|STO|RCL|PURGE|EVAL|HOME|UPDIR|CRDIR|PATH|VARS|TYPE|SIZE|GETI|PUTI|GET|PUT|OBJ>|>LIST)(?![\\w])"
+    },
+    {
+      "name": "support.function.graphics.hp-userrpl",
+      "match": "(?<![\\w])(?:PICT|PDIM|PVIEW|ERASE|LINE|TLINE|BOX|PIXON|PIXOFF|PIX\\?|GROB|>GROB|GOR|GXOR|AND|DISP|CLLCD|FREEZE|WAIT|KEY|MSGBOX|INPUT)(?![\\w])"
+    },
+    {
+      "name": "support.function.math.hp-userrpl",
+      "match": "(?<![\\w])(?:SIN|COS|TAN|ASIN|ACOS|ATAN|SQRT|ABS|INV|NEG|EXP|LN|LOG|MOD|IP|FP|FLOOR|CEIL|MAX|MIN|RAND|RND|SF|CF|FS\\?|FC\\?|RCLF|STOF)(?![\\w])"
+    },
+    {
+      "name": "constant.numeric.hp-userrpl",
+      "match": "(?<![\\w.])[-+]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[Ee][-+]?\\d+)?(?![\\w.])"
+    },
+    {
+      "name": "keyword.operator.hp-userrpl",
+      "match": "→|\\\\->|==|!=|<=|>=|[+*/^=<>-]"
+    },
+    {
+      "name": "punctuation.separator.hp-userrpl",
+      "match": "[{}\\[\\]()]"
+    }
+  ]
+}

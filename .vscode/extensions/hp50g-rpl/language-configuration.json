@@ -1,0 +1,103 @@
+{
+  "brackets": [
+    [
+      "«",
+      "»"
+    ],
+    [
+      "{",
+      "}"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "(",
+      ")"
+    ]
+  ],
+  "autoClosingPairs": [
+    {
+      "open": "«",
+      "close": "»",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    },
+    {
+      "open": "{",
+      "close": "}",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    },
+    {
+      "open": "[",
+      "close": "]",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    },
+    {
+      "open": "(",
+      "close": ")",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    },
+    {
+      "open": "\"",
+      "close": "\"",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    },
+    {
+      "open": "'",
+      "close": "'",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    }
+  ],
+  "surroundingPairs": [
+    {
+      "open": "«",
+      "close": "»"
+    },
+    {
+      "open": "{",
+      "close": "}"
+    },
+    {
+      "open": "[",
+      "close": "]"
+    },
+    {
+      "open": "(",
+      "close": ")"
+    },
+    {
+      "open": "\"",
+      "close": "\""
+    },
+    {
+      "open": "'",
+      "close": "'"
+    }
+  ],
+  "comments": {
+    "lineComment": "@"
+  },
+  "indentationRules": {
+    "increaseIndentPattern": "^\\s*(?:«|IF|IFERR|THEN|ELSE|CASE|DO|REPEAT|WHILE|.*\\b(?:FOR|START)\\b.*)\\s*$",
+    "decreaseIndentPattern": "^\\s*(?:»|END\\b|ELSE\\b|THEN\\b|NEXT\\b|STEP\\b|UNTIL\\b|REPEAT\\b)"
+  }
+}

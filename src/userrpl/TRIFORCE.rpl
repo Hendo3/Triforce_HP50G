@@ -1,0 +1,48 @@
+
+«
+    # 131d # 80d PDIM
+
+    { # 65d # 8d } PIXON
+    { # 47d # 39d } PIXON
+    { # 83d # 39d } PIXON
+
+    1. 30. FOR j
+
+        j 18. * 30. / FLOOR \-> w
+        «
+            65. w - R\->B
+            8. j + R\->B
+            2. \->LIST
+
+            65. w + R\->B
+            8. j + R\->B
+            2. \->LIST
+
+            LINE
+
+            47. w - R\->B
+            39. j + R\->B
+            2. \->LIST
+
+            47. w + R\->B
+            39. j + R\->B
+            2. \->LIST
+
+            LINE
+
+            83. w - R\->B
+            39. j + R\->B
+            2. \->LIST
+
+            83. w + R\->B
+            39. j + R\->B
+            2. \->LIST
+
+            LINE
+        »
+
+    NEXT
+
+    { # 0d # 0d } PVIEW
+    7 FREEZE
+»

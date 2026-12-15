@@ -1,0 +1,90 @@
+{
+  "Program": {
+    "prefix": "rpl",
+    "body": [
+      "«",
+      "    $0",
+      "»"
+    ],
+    "description": "User RPL program"
+  },
+  "IF / THEN / ELSE": {
+    "prefix": "if",
+    "body": [
+      "IF ${1:condition} THEN",
+      "    ${2:code}",
+      "ELSE",
+      "    ${3:code}",
+      "END",
+      "$0"
+    ],
+    "description": "Conditional"
+  },
+  "IFERR": {
+    "prefix": "iferr",
+    "body": [
+      "IFERR",
+      "    ${1:code}",
+      "THEN",
+      "    ${2:handler}",
+      "END",
+      "$0"
+    ],
+    "description": "Error handling"
+  },
+  "FOR / NEXT": {
+    "prefix": "for",
+    "body": [
+      "${1:1} ${2:10} FOR ${3:i}",
+      "    ${4:code}",
+      "NEXT",
+      "$0"
+    ],
+    "description": "Counted loop"
+  },
+  "WHILE": {
+    "prefix": "while",
+    "body": [
+      "WHILE ${1:condition} REPEAT",
+      "    ${2:code}",
+      "END",
+      "$0"
+    ],
+    "description": "Pre-test loop"
+  },
+  "DO / UNTIL": {
+    "prefix": "do",
+    "body": [
+      "DO",
+      "    ${1:code}",
+      "UNTIL ${2:condition}",
+      "END",
+      "$0"
+    ],
+    "description": "Post-test loop"
+  },
+  "Pixel": {
+    "prefix": "pixel",
+    "body": [
+      "{ # ${1:10}d # ${2:10}d } PIXON",
+      "$0"
+    ],
+    "description": "Set pixel in PICT; decimal pixel coordinates"
+  },
+  "Display message": {
+    "prefix": "disp",
+    "body": [
+      "\"${1:Hello}\" ${2:1} DISP",
+      "$0"
+    ],
+    "description": "Display on a line"
+  },
+  "Quoted variable": {
+    "prefix": "rcl",
+    "body": [
+      "'${1:NAME}' RCL",
+      "$0"
+    ],
+    "description": "Recall without evaluation"
+  }
+}

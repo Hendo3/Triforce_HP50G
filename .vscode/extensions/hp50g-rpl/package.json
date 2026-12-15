@@ -1,0 +1,42 @@
+{
+  "name": "hp50g-rpl",
+  "displayName": "HP 50g User RPL",
+  "description": "Local declarative User RPL language support for the HP 50g project.",
+  "version": "0.3.0",
+  "publisher": "hp50g-local",
+  "engines": {
+    "vscode": "^1.89.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "hp-userrpl",
+        "aliases": [
+          "HP User RPL",
+          "User RPL"
+        ],
+        "extensions": [
+          ".rpl"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "hp-userrpl",
+        "scopeName": "source.hp-userrpl",
+        "path": "./syntaxes/userrpl.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "hp-userrpl",
+        "path": "./snippets/userrpl.json"
+      }
+    ]
+  }
+}

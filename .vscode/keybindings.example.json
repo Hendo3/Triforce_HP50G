@@ -1,0 +1,20 @@
+[
+  {
+    "key": "ctrl+k ctrl+d",
+    "command": "workbench.action.tasks.runTask",
+    "args": "HP50g: Deploy new",
+    "when": "editorTextFocus && editorLangId == hp-userrpl"
+  },
+  {
+    "key": "ctrl+k ctrl+r",
+    "command": "workbench.action.tasks.runTask",
+    "args": "HP50g: Replace existing",
+    "when": "editorTextFocus && editorLangId == hp-userrpl"
+  },
+  {
+    "key": "ctrl+k  ctrl+h",
+    "command": "workbench.action.tasks.runTask",
+    "args": "HP50g: Diagnose",
+    "when": "editorTextFocus && editorLangId == hp-userrpl"
+  }
+]

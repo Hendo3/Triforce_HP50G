@@ -1,3 +1,10 @@
+# Git ignore file for HP50g project
+
+# Environment files
+.github/
+.git/
+
+
 # Generated artifacts
 /build/
 
@@ -19,5 +26,6 @@ __pycache__/
 *.swp
 *~
 
+VSCODE.md
 # Preserve empty source directories
 !**/.gitkeep
