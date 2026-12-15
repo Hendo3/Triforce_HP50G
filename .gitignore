@@ -1,0 +1,23 @@
+# Generated artifacts
+/build/
+
+# Calculator backups
+/backups/
+
+# Diagnostic and runtime logs
+/dumps/
+/logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Preserve empty source directories
+!**/.gitkeep

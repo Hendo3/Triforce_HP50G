@@ -1,0 +1,15 @@
+
+set modem type none
+set port /dev/serial/by-id/usb-HP_Company_HPx9G+_Device-if00-port0
+set speed 9600
+set carrier-watch off
+set flow none
+set parity none
+set control prefix all
+set block 3
+set file type binary
+set send packet-length 80
+set retry 5
+set transfer display crt
+
+show communications

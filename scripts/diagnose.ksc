@@ -1,0 +1,21 @@
+set take echo on
+set take error on
+
+echo [STEP 01] Loading configuration
+take scripts/hp50g.ksc
+
+echo [STEP 02] Setting transfer mode
+set transfer mode manual
+set file type binary
+
+echo [STEP 03] Opening packet log
+log packets logs/diagnose_packets.log
+
+echo [STEP 04] Remote directory
+remote directory
+
+echo [STEP 05] Redirected remote directory
+remote directory > logs/diagnose_directory.txt
+
+echo [STEP 06] Completed
+exit 0
